@@ -174,7 +174,7 @@ const Home = () => {
                   value={formData.service}
                   onChange={handleChange}
                   required
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#5a2d5a] bg-white"
+                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white"
                 >
                   <option value="">Sélectionnez un service</option>
                   <option value="reiki">Séance de Reiki</option>
