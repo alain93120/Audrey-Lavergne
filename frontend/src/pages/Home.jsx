@@ -41,20 +41,20 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Simple Navigation */}
-      <nav className="bg-[#d4c4b0] py-4 px-6 shadow-md">
+      <nav className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 py-4 px-6 shadow-lg">
         <div className="container mx-auto flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-[#5a2d5a]">Audrey Lavergne</h1>
+          <h1 className="text-2xl font-bold text-white">Audrey Lavergne</h1>
           <div className="hidden md:flex gap-6">
-            <Link to="/" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Accueil</Link>
-            <Link to="/audrey-lavergne" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">À propos</Link>
-            <Link to="/reiki" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Reiki</Link>
-            <Link to="/coordonnees" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Contact</Link>
+            <Link to="/" className="text-white hover:text-indigo-100 font-medium transition-colors">Accueil</Link>
+            <Link to="/audrey-lavergne" className="text-white hover:text-indigo-100 font-medium transition-colors">À propos</Link>
+            <Link to="/reiki" className="text-white hover:text-indigo-100 font-medium transition-colors">Reiki</Link>
+            <Link to="/coordonnees" className="text-white hover:text-indigo-100 font-medium transition-colors">Contact</Link>
           </div>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <div className="bg-gradient-to-br from-purple-50 to-pink-50 py-16">
+      <div className="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 py-16">
         <div className="container mx-auto px-6 text-center">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-800 mb-6">
             Bienvenue
