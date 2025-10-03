@@ -72,14 +72,14 @@ const Home = () => {
       <div className="container mx-auto px-6 py-16">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <Calendar className="w-16 h-16 mx-auto mb-4 text-[#5a2d5a]" />
+            <Calendar className="w-16 h-16 mx-auto mb-4 text-indigo-600" />
             <h2 className="text-4xl font-bold text-gray-800 mb-4">Prendre Rendez-vous</h2>
             <p className="text-lg text-gray-600">
               Réservez votre séance de Reiki ou consultation en remplissant le formulaire ci-dessous
             </p>
           </div>
 
-          <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 md:p-12 rounded-lg shadow-xl">
+          <div className="bg-white p-8 md:p-12 rounded-2xl shadow-2xl border border-gray-100">
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name */}
               <div>
