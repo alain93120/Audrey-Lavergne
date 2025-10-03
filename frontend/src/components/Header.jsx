@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Search } from 'lucide-react';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,13 +17,22 @@ const Header = () => {
 
   return (
     <header className="relative">
-      {/* Hero Image */}
-      <div className="w-full h-[180px] overflow-hidden">
+      {/* Hero Image with Search */}
+      <div className="w-full h-[180px] overflow-hidden relative">
         <img
           src="https://images.unsplash.com/photo-1701637342612-1884de71474b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxwZWFjZWZ1bCUyMGZvcmVzdCUyMHN1bmxpZ2h0fGVufDB8fHx8MTc1OTUwNTE0MXww&ixlib=rb-4.1.0&q=85"
           alt="Peaceful forest"
           className="w-full h-full object-cover"
         />
+        {/* Search Box */}
+        <div className="absolute top-4 right-6 hidden md:flex items-center gap-2 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-md shadow-md">
+          <Search size={18} className="text-gray-500" />
+          <input
+            type="text"
+            placeholder="Search..."
+            className="bg-transparent border-none outline-none text-sm text-gray-700 w-32"
+          />
+        </div>
       </div>
 
       {/* Navigation */}
