@@ -203,7 +203,7 @@ const Home = () => {
               {/* Submit Button */}
               <Button
                 type="submit"
-                className="w-full bg-[#5a2d5a] hover:bg-[#6b3d6b] text-white py-6 text-lg font-semibold flex items-center justify-center gap-2 transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white py-6 text-lg font-semibold flex items-center justify-center gap-2 transition-all duration-300 shadow-lg hover:shadow-xl"
               >
                 <Send size={20} />
                 Envoyer ma demande
