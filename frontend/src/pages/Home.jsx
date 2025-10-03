@@ -1,29 +1,219 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { Calendar, Clock, User, Mail, Phone, Send } from 'lucide-react';
+import { Button } from '../components/ui/button';
+import { Input } from '../components/ui/input';
+import { Textarea } from '../components/ui/textarea';
 
 const Home = () => {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    date: '',
+    time: '',
+    service: '',
+    message: ''
+  });
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log('Demande de rendez-vous:', formData);
+    alert('Votre demande de rendez-vous a été envoyée avec succès! Audrey vous contactera sous 24-48h.');
+    setFormData({
+      name: '',
+      email: '',
+      phone: '',
+      date: '',
+      time: '',
+      service: '',
+      message: ''
+    });
+  };
+
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  };
+
   return (
     <div className="min-h-screen bg-white">
+      {/* Simple Navigation */}
+      <nav className="bg-[#d4c4b0] py-4 px-6 shadow-md">
+        <div className="container mx-auto flex justify-between items-center">
+          <h1 className="text-2xl font-bold text-[#5a2d5a]">Audrey Lavergne</h1>
+          <div className="hidden md:flex gap-6">
+            <Link to="/" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Accueil</Link>
+            <Link to="/audrey-lavergne" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">À propos</Link>
+            <Link to="/reiki" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Reiki</Link>
+            <Link to="/coordonnees" className="text-[#5a2d5a] hover:text-[#6b3d6b] font-medium transition-colors">Contact</Link>
+          </div>
+        </div>
+      </nav>
+
       {/* Hero Section */}
-      <div className="container mx-auto px-6 py-16">
-        <div className="text-center max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+      <div className="bg-gradient-to-br from-purple-50 to-pink-50 py-16">
+        <div className="container mx-auto px-6 text-center">
+          <h1 className="text-5xl md:text-6xl font-bold text-gray-800 mb-6">
             Bienvenue
           </h1>
-          <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+          <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
             Grâce aux techniques de soins que l'on m'a enseigné, et aux outils de développement personnel que j'emploie, j'ai évolué. Aujourd'hui, je suis arrivée à une transition dans ma vie : je souhaite transmettre mes connaissances.
           </p>
-          <p className="text-lg text-gray-600 mb-12">
+          <p className="text-lg text-gray-600 mb-12 max-w-2xl mx-auto">
             Je cherche en permanence à évoluer pour me perfectionner et me spécialiser ; aujourd'hui je pratique et j'enseigne le REIKI USUI.
           </p>
-          <Link
-            to="/audrey-lavergne"
-            className="inline-flex items-center gap-2 bg-[#5a2d5a] text-white px-8 py-4 rounded-lg hover:bg-[#6b3d6b] transition-colors duration-300 shadow-md hover:shadow-lg"
-          >
-            Découvrir mon parcours
-            <ArrowRight size={20} />
-          </Link>
+        </div>
+      </div>
+
+      {/* Appointment Section */}
+      <div className="container mx-auto px-6 py-16">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <Calendar className="w-16 h-16 mx-auto mb-4 text-[#5a2d5a]" />
+            <h2 className="text-4xl font-bold text-gray-800 mb-4">Prendre Rendez-vous</h2>
+            <p className="text-lg text-gray-600">
+              Réservez votre séance de Reiki ou consultation en remplissant le formulaire ci-dessous
+            </p>
+          </div>
+
+          <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 md:p-12 rounded-lg shadow-xl">
+            <form onSubmit={handleSubmit} className="space-y-6">
+              {/* Name */}
+              <div>
+                <label className="flex items-center gap-2 text-gray-700 font-medium mb-2">
+                  <User size={20} />
+                  Nom complet *
+                </label>
+                <Input
+                  type="text"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  placeholder="Votre nom"
+                  required
+                  className="w-full"
+                />
+              </div>
+
+              {/* Email and Phone */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label className="flex items-center gap-2 text-gray-700 font-medium mb-2">
+                    <Mail size={20} />
+                    Email *
+                  </label>
+                  <Input
+                    type="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    placeholder="votre@email.com"
+                    required
+                    className="w-full"
+                  />
+                </div>
+                <div>
+                  <label className="flex items-center gap-2 text-gray-700 font-medium mb-2">
+                    <Phone size={20} />
+                    Téléphone *
+                  </label>
+                  <Input
+                    type="tel"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    placeholder="06 12 34 56 78"
+                    required
+                    className="w-full"
+                  />
+                </div>
+              </div>
+
+              {/* Date and Time */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label className="flex items-center gap-2 text-gray-700 font-medium mb-2">
+                    <Calendar size={20} />
+                    Date souhaitée *
+                  </label>
+                  <Input
+                    type="date"
+                    name="date"
+                    value={formData.date}
+                    onChange={handleChange}
+                    required
+                    className="w-full"
+                  />
+                </div>
+                <div>
+                  <label className="flex items-center gap-2 text-gray-700 font-medium mb-2">
+                    <Clock size={20} />
+                    Heure souhaitée *
+                  </label>
+                  <Input
+                    type="time"
+                    name="time"
+                    value={formData.time}
+                    onChange={handleChange}
+                    required
+                    className="w-full"
+                  />
+                </div>
+              </div>
+
+              {/* Service */}
+              <div>
+                <label className="text-gray-700 font-medium mb-2 block">
+                  Type de service *
+                </label>
+                <select
+                  name="service"
+                  value={formData.service}
+                  onChange={handleChange}
+                  required
+                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#5a2d5a] bg-white"
+                >
+                  <option value="">Sélectionnez un service</option>
+                  <option value="reiki">Séance de Reiki</option>
+                  <option value="formation">Formation Reiki</option>
+                  <option value="entreprise">Formation Entreprise</option>
+                  <option value="atelier">Atelier Particulier</option>
+                  <option value="consultation">Consultation</option>
+                </select>
+              </div>
+
+              {/* Message */}
+              <div>
+                <label className="text-gray-700 font-medium mb-2 block">
+                  Message (optionnel)
+                </label>
+                <Textarea
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
+                  placeholder="Décrivez brièvement votre demande ou vos attentes..."
+                  rows={4}
+                  className="w-full"
+                />
+              </div>
+
+              {/* Submit Button */}
+              <Button
+                type="submit"
+                className="w-full bg-[#5a2d5a] hover:bg-[#6b3d6b] text-white py-6 text-lg font-semibold flex items-center justify-center gap-2 transition-all duration-300 shadow-lg hover:shadow-xl"
+              >
+                <Send size={20} />
+                Envoyer ma demande
+              </Button>
+
+              <p className="text-sm text-gray-600 text-center mt-4">
+                Je vous répondrai sous 24-48 heures pour confirmer votre rendez-vous
+              </p>
+            </form>
+          </div>
         </div>
       </div>
 
