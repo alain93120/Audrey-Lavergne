@@ -64,11 +64,14 @@ const AudreyLavergne = () => {
             {/* Profile Section */}
             <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 rounded-lg shadow-sm text-center">
               <div className="flex justify-center mb-6">
-                <div className="w-[250px] h-[280px] bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg shadow-md overflow-hidden">
-                  <div className="w-full h-full flex items-center justify-center text-gray-500">
-                    <div className="text-center">
-                      <div className="text-6xl mb-2">👤</div>
-                      <div className="text-sm">Audrey Lavergne</div>
+                <div className="w-[250px] h-[280px] bg-gradient-to-br from-gray-300 to-gray-400 rounded-lg shadow-lg overflow-hidden border-4 border-white">
+                  <div className="w-full h-full flex items-center justify-center">
+                    <div className="text-center text-white">
+                      <div className="w-24 h-24 bg-white/30 rounded-full mx-auto mb-4 flex items-center justify-center backdrop-blur-sm">
+                        <div className="w-20 h-20 bg-white/50 rounded-full"></div>
+                      </div>
+                      <div className="text-lg font-medium">Audrey Lavergne</div>
+                      <div className="text-sm opacity-90 mt-1">Formatrice & Maître Reiki</div>
                     </div>
                   </div>
                 </div>
