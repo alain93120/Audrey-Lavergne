@@ -1,5 +1,6 @@
 import React from 'react';
 import { CheckCircle } from 'lucide-react';
+import Navigation from '../components/Navigation';
 
 const FormationsEntreprises = () => {
   const formations = [
