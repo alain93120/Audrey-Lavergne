@@ -1,8 +1,12 @@
 import React from 'react';
+import Navigation from '../components/Navigation';
 
 const Reiki = () => {
   return (
     <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <Navigation />
+      
       <div className="container mx-auto px-6 py-12">
         {/* Header */}
         <div className="text-center mb-12">
@@ -15,9 +19,9 @@ const Reiki = () => {
         {/* Main Image */}
         <div className="mb-12 flex justify-center">
           <img
-            src="https://images.pexels.com/photos/6931979/pexels-photo-6931979.jpeg"
-            alt="Reiki"
-            className="w-full max-w-2xl h-[400px] object-cover rounded-lg shadow-lg"
+            src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/bv6sadna_Capture_PNG.avif"
+            alt="Audrey Lavergne"
+            className="w-full max-w-md h-auto rounded-2xl shadow-2xl border-4 border-white"
           />
         </div>
 
