@@ -92,9 +92,9 @@ const AteliersParticuliers = () => {
       </div>
 
       {/* Footer */}
-      <footer className="bg-[#d4c4b0] py-6 mt-12">
+      <footer className="bg-gradient-to-r from-gray-800 to-gray-900 py-8 mt-12">
         <div className="container mx-auto px-6 text-center">
-          <p className="text-[#5a2d5a] text-sm">
+          <p className="text-gray-300 text-sm">
             © 2016 Audrey Lavergne - Tous droits réservés
           </p>
         </div>
