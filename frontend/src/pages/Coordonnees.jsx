@@ -1,5 +1,6 @@
 import React from 'react';
 import { Mail, Phone, MapPin } from 'lucide-react';
+import Navigation from '../components/Navigation';
 
 const Coordonnees = () => {
   return (
