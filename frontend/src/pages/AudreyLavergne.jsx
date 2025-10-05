@@ -1,9 +1,12 @@
 import React from 'react';
 import { Mail, Phone } from 'lucide-react';
+import Navigation from '../components/Navigation';
 
 const AudreyLavergne = () => {
   return (
     <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <Navigation />
       {/* Main Content */}
       <div className="container mx-auto px-6 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
