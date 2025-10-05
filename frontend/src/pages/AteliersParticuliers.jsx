@@ -1,5 +1,6 @@
 import React from 'react';
 import { Heart, Users, Sparkles } from 'lucide-react';
+import Navigation from '../components/Navigation';
 
 const AteliersParticuliers = () => {
   const ateliers = [
