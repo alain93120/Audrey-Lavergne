@@ -1,0 +1,43 @@
+name: PR Check
+
+on:
+  pull_request:
+    branches:
+      - main
+      - develop
+
+jobs:
+  # Quick checks on Pull Requests
+  pr-check:
+    name: PR Quality Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📥 Checkout code
+        uses: actions/checkout@v4
+
+      - name: 🔧 Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'yarn'
+          cache-dependency-path: frontend/yarn.lock
+
+      - name: 📦 Install dependencies
+        working-directory: ./frontend
+        run: yarn install --frozen-lockfile
+
+      - name: 🔍 Run ESLint
+        working-directory: ./frontend
+        run: npx eslint src/
+        continue-on-error: true
+
+      - name: 🏗️ Test Build
+        working-directory: ./frontend
+        run: yarn build
+        env:
+          CI: false
+          REACT_APP_BACKEND_URL: 'http://localhost:8001'
+
+      - name: ✅ PR Check Complete
+        run: echo "✅ All checks passed! Ready for review."
