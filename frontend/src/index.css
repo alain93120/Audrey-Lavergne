@@ -20,6 +20,17 @@ code {
         monospace;
 }
 
+/* Hide Emergent badge if it appears */
+#emergent-badge,
+[id*="emergent"],
+[class*="emergent-badge"],
+a[href*="emergent.sh"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
 
 
 @layer base {
