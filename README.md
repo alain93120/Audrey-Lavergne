@@ -69,7 +69,7 @@ Fournir une plateforme moderne, responsive et accessible pour présenter les ser
 
 ## 🏗️ Architecture technique
 
-### Vue d'ensemble
+### Vue d'ensemble (Simplifiée)
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -82,33 +82,21 @@ Fournir une plateforme moderne, responsive et accessible pour présenter les ser
 │              FRONTEND (React SPA)                    │
 │  • React 19 + React Router                          │
 │  • TailwindCSS + Shadcn/ui                          │
-│  • Axios pour requêtes API                          │
-└─────────────────────┬───────────────────────────────┘
-                      │
-                      │ REST API (/api/*)
-                      ▼
-┌─────────────────────────────────────────────────────┐
-│              BACKEND (FastAPI)                       │
-│  • Python 3.11+                                     │
-│  • Endpoints REST                                   │
-│  • Validation Pydantic                              │
-└─────────────────────┬───────────────────────────────┘
-                      │
-                      │ MongoDB Driver (Motor)
-                      ▼
-┌─────────────────────────────────────────────────────┐
-│              DATABASE (MongoDB)                      │
-│  • Collections: appointments, users, etc.           │
+│  • EmailJS pour formulaires                         │
+│  • Hébergement: Vercel/Netlify                      │
 └─────────────────────────────────────────────────────┘
 ```
+
+**Note** : Le backend FastAPI a été supprimé pour simplifier l'architecture. Le formulaire de contact utilise maintenant EmailJS (aucun serveur nécessaire).
 
 ### Stack technique complète
 
 | Couche | Technologies |
 |--------|-------------|
 | **Frontend** | React 19, React Router v7, TailwindCSS 3.4, Shadcn/ui, Lucide Icons |
-| **Backend** | FastAPI 0.110, Pydantic, Motor (async MongoDB driver) |
-| **Base de données** | MongoDB 4.5+ |
+| **Formulaires** | EmailJS (service externe) |
+| **Hébergement** | Vercel (gratuit) |
+| **CI/CD** | GitHub Actions |
 | **Styling** | TailwindCSS, CSS Modules, Gradients modernes |
 | **Forms** | React Hook Form, Zod validation |
 | **Build** | Craco, Webpack |
