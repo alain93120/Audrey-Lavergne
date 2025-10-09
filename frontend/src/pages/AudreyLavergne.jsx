@@ -51,13 +51,11 @@ const AudreyLavergne = () => {
             {/* Certificate Image */}
             <div className="flex justify-center">
               <div className="bg-white p-4 rounded-lg shadow-md border border-gray-200">
-                <div className="w-[350px] h-[250px] bg-gradient-to-br from-amber-50 to-orange-50 rounded flex items-center justify-center border-4 border-double border-amber-600">
-                  <div className="text-center p-6">
-                    <div className="text-amber-700 text-xl font-serif mb-2">RÉPUBLIQUE FRANÇAISE</div>
-                    <div className="text-amber-600 text-sm font-serif">Certificat d'Enseignement</div>
-                    <div className="mt-4 text-xs text-amber-700">CNAM - Communication</div>
-                  </div>
-                </div>
+                <img
+                  src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/bexf1sja_image.png"
+                  alt="Diplôme Master Audrey Lavergne"
+                  className="w-full max-w-[500px] h-auto rounded"
+                />
               </div>
             </div>
           </div>
