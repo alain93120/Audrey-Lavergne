@@ -110,8 +110,6 @@ Avant de commencer, assurez-vous d'avoir installé :
 
 - **Node.js** : v18.0.0 ou supérieur ([Télécharger](https://nodejs.org/))
 - **Yarn** : v1.22.0 ou supérieur (`npm install -g yarn`)
-- **Python** : v3.11 ou supérieur ([Télécharger](https://www.python.org/))
-- **MongoDB** : v4.5 ou supérieur ([Télécharger](https://www.mongodb.com/try/download/community))
 - **Git** : Pour cloner le dépôt ([Télécharger](https://git-scm.com/))
 
 ### Vérifier les installations
@@ -119,9 +117,10 @@ Avant de commencer, assurez-vous d'avoir installé :
 ```bash
 node --version    # v18.0.0 ou supérieur
 yarn --version    # 1.22.0 ou supérieur
-python --version  # Python 3.11 ou supérieur
-mongod --version  # db version v4.5 ou supérieur
+git --version     # 2.0.0 ou supérieur
 ```
+
+**Note** : Python et MongoDB ne sont plus nécessaires (backend supprimé).
 
 ---
 
