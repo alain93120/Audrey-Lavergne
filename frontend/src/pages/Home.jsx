@@ -75,14 +75,19 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Simple Navigation */}
-      <nav className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 py-4 px-6 shadow-lg">
-        <div className="container mx-auto flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-white">Audrey Lavergne</h1>
-          <div className="hidden md:flex gap-6">
-            <Link to="/" className="text-white hover:text-indigo-100 font-medium transition-colors">Accueil</Link>
-            <Link to="/audrey-lavergne" className="text-white hover:text-indigo-100 font-medium transition-colors">À propos</Link>
-            <Link to="/reiki" className="text-white hover:text-indigo-100 font-medium transition-colors">Reiki</Link>
-            <Link to="/coordonnees" className="text-white hover:text-indigo-100 font-medium transition-colors">Contact</Link>
+      <nav className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 shadow-lg sticky top-0 z-50">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="flex justify-between items-center py-4">
+            <Link to="/" className="text-white text-xl md:text-2xl font-bold hover:opacity-80 transition-opacity">
+              Audrey Lavergne
+            </Link>
+            <div className="flex gap-3 sm:gap-6">
+              <Link to="/" className="text-white hover:text-indigo-100 font-medium transition-colors text-sm sm:text-base">Accueil</Link>
+              <Link to="/audrey-lavergne" className="text-white hover:text-indigo-100 font-medium transition-colors text-sm sm:text-base">À propos</Link>
+              <Link to="/reiki" className="text-white hover:text-indigo-100 font-medium transition-colors text-sm sm:text-base">Reiki</Link>
+              <Link to="/tarifs" className="text-white hover:text-indigo-100 font-medium transition-colors text-sm sm:text-base hidden sm:inline">Tarifs</Link>
+              <Link to="/coordonnees" className="text-white hover:text-indigo-100 font-medium transition-colors text-sm sm:text-base">Contact</Link>
+            </div>
           </div>
         </div>
       </nav>
