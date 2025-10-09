@@ -169,53 +169,24 @@ REACT_APP_EMAILJS_PUBLIC_KEY=votre_public_key
 
 ## 💻 Lancement local
 
-### Démarrer tous les services
+### Démarrer l'application
 
-#### Option 1 : Avec Supervisor (recommandé)
-
-```bash
-# Depuis la racine du projet
-sudo supervisorctl restart all
-```
-
-Supervisor gère automatiquement :
-- Frontend sur `http://localhost:3000`
-- Backend sur `http://localhost:8001`
-- Hot reload activé pour les deux
-
-#### Option 2 : Démarrage manuel
-
-**Terminal 1 - Frontend :**
+**Frontend uniquement** :
 ```bash
 cd frontend
 yarn start
 # Application disponible sur http://localhost:3000
 ```
 
-**Terminal 2 - Backend :**
-```bash
-cd backend
-source venv/bin/activate
-uvicorn server:app --host 0.0.0.0 --port 8001 --reload
-# API disponible sur http://localhost:8001
-# Documentation Swagger : http://localhost:8001/docs
-```
-
-**Terminal 3 - MongoDB :**
-```bash
-mongod
-# Base de données sur localhost:27017
-```
+L'application se recharge automatiquement à chaque modification (hot reload).
 
 ### Vérifier que tout fonctionne
 
 1. **Frontend** : Ouvrir http://localhost:3000
-2. **Backend** : Ouvrir http://localhost:8001/docs (Swagger UI)
-3. **Test API** : 
-   ```bash
-   curl http://localhost:8001/api/
-   # Réponse attendue : {"message": "Hello World"}
-   ```
+2. **Formulaire** : Tester l'envoi d'un email de test
+3. **Email** : Vérifier la réception dans Gmail
+
+**Note** : Plus besoin de lancer un backend ou MongoDB !
 
 ---
 
