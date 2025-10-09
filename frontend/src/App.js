@@ -7,6 +7,7 @@ import FormationsEntreprises from "./pages/FormationsEntreprises";
 import AteliersParticuliers from "./pages/AteliersParticuliers";
 import Reiki from "./pages/Reiki";
 import Coordonnees from "./pages/Coordonnees";
+import Tarifs from "./pages/Tarifs";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="/formations-entreprises" element={<FormationsEntreprises />} />
           <Route path="/ateliers-particuliers" element={<AteliersParticuliers />} />
           <Route path="/reiki" element={<Reiki />} />
+          <Route path="/tarifs" element={<Tarifs />} />
           <Route path="/coordonnees" element={<Coordonnees />} />
         </Routes>
       </BrowserRouter>
