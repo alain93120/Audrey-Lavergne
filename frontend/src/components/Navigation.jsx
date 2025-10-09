@@ -10,6 +10,7 @@ const Navigation = () => {
           <Link to="/" className="text-white hover:text-indigo-100 font-medium transition-colors">Accueil</Link>
           <Link to="/audrey-lavergne" className="text-white hover:text-indigo-100 font-medium transition-colors">À propos</Link>
           <Link to="/reiki" className="text-white hover:text-indigo-100 font-medium transition-colors">Reiki</Link>
+          <Link to="/tarifs" className="text-white hover:text-indigo-100 font-medium transition-colors">Tarifs</Link>
           <Link to="/coordonnees" className="text-white hover:text-indigo-100 font-medium transition-colors">Contact</Link>
         </div>
       </div>
