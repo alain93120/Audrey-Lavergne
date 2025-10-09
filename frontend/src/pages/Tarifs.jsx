@@ -78,20 +78,28 @@ const Tarifs = () => {
         </div>
 
         {/* Images des espaces */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-          <div className="rounded-xl overflow-hidden shadow-lg">
-            <img
-              src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/uh5wtvuj_image.png"
-              alt="Espace de soin Reiki"
-              className="w-full h-[300px] object-cover"
-            />
-          </div>
-          <div className="rounded-xl overflow-hidden shadow-lg">
-            <img
-              src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/fcrh4o2k_image.png"
-              alt="Séance Reiki"
-              className="w-full h-[300px] object-cover"
-            />
+        <div className="mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+            <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-white transform hover:scale-105 transition-transform duration-300">
+              <img
+                src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/uh5wtvuj_image.png"
+                alt="Espace de soin Reiki"
+                className="w-full h-[350px] lg:h-[450px] object-cover"
+              />
+              <div className="bg-gradient-to-r from-indigo-600 to-purple-600 p-4 text-center">
+                <p className="text-white font-semibold text-lg">Espace de Soin</p>
+              </div>
+            </div>
+            <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-white transform hover:scale-105 transition-transform duration-300">
+              <img
+                src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/fcrh4o2k_image.png"
+                alt="Séance Reiki"
+                className="w-full h-[350px] lg:h-[450px] object-cover"
+              />
+              <div className="bg-gradient-to-r from-purple-600 to-pink-500 p-4 text-center">
+                <p className="text-white font-semibold text-lg">Séance de Reiki</p>
+              </div>
+            </div>
           </div>
         </div>
 
