@@ -93,15 +93,15 @@ const Home = () => {
       </nav>
 
       {/* Hero Section */}
-      <div className="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 py-16">
-        <div className="container mx-auto px-6 text-center">
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-800 mb-6">
+      <div className="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 py-8 sm:py-12 md:py-16">
+        <div className="container mx-auto px-4 sm:px-6 text-center">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 sm:mb-6">
             Bienvenue
           </h1>
-          <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-4 sm:mb-6 md:mb-8 leading-relaxed max-w-3xl mx-auto px-4">
             Grâce aux techniques de soins que l'on m'a enseigné, et aux outils de développement personnel que j'emploie, j'ai évolué. Aujourd'hui, je suis arrivée à une transition dans ma vie : je souhaite transmettre mes connaissances.
           </p>
-          <p className="text-lg text-gray-600 mb-12 max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 mb-8 sm:mb-12 max-w-2xl mx-auto px-4">
             Je cherche en permanence à évoluer pour me perfectionner et me spécialiser ; aujourd'hui je pratique et j'enseigne le REIKI USUI.
           </p>
         </div>
