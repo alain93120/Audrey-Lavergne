@@ -67,16 +67,12 @@ const AudreyLavergne = () => {
             {/* Profile Section */}
             <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 rounded-lg shadow-sm text-center">
               <div className="flex justify-center mb-6">
-                <div className="w-[250px] h-[280px] bg-gradient-to-br from-gray-300 to-gray-400 rounded-lg shadow-lg overflow-hidden border-4 border-white">
-                  <div className="w-full h-full flex items-center justify-center">
-                    <div className="text-center text-white">
-                      <div className="w-24 h-24 bg-white/30 rounded-full mx-auto mb-4 flex items-center justify-center backdrop-blur-sm">
-                        <div className="w-20 h-20 bg-white/50 rounded-full"></div>
-                      </div>
-                      <div className="text-lg font-medium">Audrey Lavergne</div>
-                      <div className="text-sm opacity-90 mt-1">Formatrice & Maître Reiki</div>
-                    </div>
-                  </div>
+                <div className="w-[250px] h-[280px] rounded-lg shadow-lg overflow-hidden border-4 border-white">
+                  <img
+                    src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/uhs8i20e_image.png"
+                    alt="Audrey Lavergne"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
               <h3 className="text-xl font-semibold text-gray-800 mb-2">Formatrice depuis 2001</h3>
