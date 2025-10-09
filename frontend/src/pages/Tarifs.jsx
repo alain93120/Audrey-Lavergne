@@ -78,12 +78,13 @@ const Tarifs = () => {
         </div>
 
         {/* Images des espaces */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16 max-w-5xl mx-auto">
           <div className="rounded-xl overflow-hidden shadow-xl border border-gray-200 bg-white">
             <img
               src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/uh5wtvuj_image.png"
               alt="Espace de soin Reiki"
               className="w-full h-auto object-contain"
+              style={{ maxHeight: '350px' }}
               loading="eager"
             />
           </div>
@@ -92,6 +93,7 @@ const Tarifs = () => {
               src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/fcrh4o2k_image.png"
               alt="Séance Reiki"
               className="w-full h-auto object-contain"
+              style={{ maxHeight: '350px' }}
               loading="eager"
             />
           </div>
