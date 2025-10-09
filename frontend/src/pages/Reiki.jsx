@@ -19,9 +19,9 @@ const Reiki = () => {
         {/* Main Image */}
         <div className="mb-12 flex justify-center">
           <img
-            src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/bv6sadna_Capture_PNG.avif"
-            alt="Audrey Lavergne"
-            className="w-full max-w-md h-auto rounded-2xl shadow-2xl border-4 border-white"
+            src="https://customer-assets.emergentagent.com/job_lavergne-showcase/artifacts/enyavkuj_image.png"
+            alt="Certificat Maîtrise de Reiki - Audrey Lavergne"
+            className="w-full max-w-2xl h-auto rounded-2xl shadow-2xl border-4 border-white"
           />
         </div>
 
