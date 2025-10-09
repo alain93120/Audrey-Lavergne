@@ -202,7 +202,6 @@ audrey-lavergne/
 │   ├── src/
 │   │   ├── components/          # Composants réutilisables
 │   │   │   ├── ui/              # Composants Shadcn/ui
-│   │   │   ├── Header.jsx       # Ancien header (non utilisé)
 │   │   │   └── Navigation.jsx   # Navigation actuelle
 │   │   ├── pages/               # Pages principales
 │   │   │   ├── Home.jsx         # Page d'accueil + formulaire RDV
@@ -219,17 +218,21 @@ audrey-lavergne/
 │   ├── tailwind.config.js       # Configuration Tailwind
 │   └── craco.config.js          # Configuration build
 │
-├── backend/                     # API FastAPI
-│   ├── server.py                # Point d'entrée FastAPI
-│   ├── requirements.txt         # Dépendances Python
-│   └── .env                     # Variables d'environnement
+├── .github/
+│   └── workflows/               # CI/CD GitHub Actions
+│       ├── ci-cd.yml            # Pipeline principale
+│       └── pr-check.yml         # Vérification PR
 │
-├── tests/                       # Tests (à développer)
-│   └── __init__.py
+├── docs/                        # Documentation
+│   ├── EMAILJS_SETUP.md         # Guide EmailJS
+│   ├── GITHUB_SECRETS.md        # Configuration secrets
+│   └── ARCHITECTURE.md          # Architecture simplifiée
 │
 ├── .gitignore                   # Fichiers ignorés par Git
 ├── README.md                    # Ce fichier
-└── test_result.md               # Protocole de test
+├── CONTRIBUTING.md              # Guide de contribution
+├── CHANGELOG.md                 # Historique des versions
+└── AUDIT.md                     # Rapport d'audit DevOps
 ```
 
 ---
