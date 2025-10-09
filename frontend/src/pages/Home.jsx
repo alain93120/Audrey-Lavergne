@@ -4,6 +4,7 @@ import { Calendar, Clock, User, Mail, Phone, Send } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
+import emailjs from '@emailjs/browser';
 
 const Home = () => {
   const [formData, setFormData] = useState({
@@ -15,20 +16,53 @@ const Home = () => {
     service: '',
     message: ''
   });
+  
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log('Demande de rendez-vous:', formData);
-    alert('Votre demande de rendez-vous a été envoyée avec succès! Audrey vous contactera sous 24-48h.');
-    setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      date: '',
-      time: '',
-      service: '',
-      message: ''
-    });
+    setIsSubmitting(true);
+
+    try {
+      // Configuration EmailJS
+      // TODO: Remplacer par vos vraies clés EmailJS
+      const serviceID = process.env.REACT_APP_EMAILJS_SERVICE_ID || 'YOUR_SERVICE_ID';
+      const templateID = process.env.REACT_APP_EMAILJS_TEMPLATE_ID || 'YOUR_TEMPLATE_ID';
+      const publicKey = process.env.REACT_APP_EMAILJS_PUBLIC_KEY || 'YOUR_PUBLIC_KEY';
+
+      // Préparer les données pour le template EmailJS
+      const templateParams = {
+        from_name: formData.name,
+        from_email: formData.email,
+        phone: formData.phone,
+        appointment_date: formData.date,
+        appointment_time: formData.time,
+        service_type: formData.service,
+        message: formData.message,
+        to_email: 'audreylavergne247@gmail.com'
+      };
+
+      // Envoyer l'email via EmailJS
+      await emailjs.send(serviceID, templateID, templateParams, publicKey);
+
+      alert('✅ Votre demande de rendez-vous a été envoyée avec succès! Audrey vous contactera sous 24-48h.');
+      
+      // Réinitialiser le formulaire
+      setFormData({
+        name: '',
+        email: '',
+        phone: '',
+        date: '',
+        time: '',
+        service: '',
+        message: ''
+      });
+    } catch (error) {
+      console.error('Erreur lors de l\'envoi:', error);
+      alert('❌ Une erreur est survenue. Veuillez réessayer ou contacter directement par email: audreylavergne247@gmail.com');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleChange = (e) => {
