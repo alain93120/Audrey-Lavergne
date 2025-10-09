@@ -117,18 +117,6 @@ const AudreyLavergne = () => {
                 </a>
               </div>
             </div>
-
-            {/* Additional Certificate */}
-            <div className="flex justify-center">
-              <div className="bg-white p-4 rounded-lg shadow-md border border-gray-200">
-                <div className="w-[320px] h-[240px] bg-gradient-to-br from-blue-50 to-indigo-50 rounded flex items-center justify-center border-2 border-blue-300">
-                  <div className="text-center p-4">
-                    <div className="text-blue-700 text-lg font-serif mb-2">Certifications</div>
-                    <div className="text-blue-600 text-xs font-serif">Formation & Enseignement</div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
