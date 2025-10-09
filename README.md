@@ -140,56 +140,29 @@ cd frontend
 yarn install
 ```
 
-### 3. Installation du Backend
+### 3. Configuration EmailJS (obligatoire)
 
-```bash
-cd ../backend
-python -m venv venv
-source venv/bin/activate  # Sur Windows : venv\Scripts\activate
-pip install -r requirements.txt
-```
+Le formulaire de contact utilise EmailJS. Suivez le guide complet : [EMAILJS_SETUP.md](./EMAILJS_SETUP.md)
+
+**Résumé rapide** :
+1. Créez un compte sur [EmailJS.com](https://www.emailjs.com/)
+2. Configurez un service (Gmail recommandé)
+3. Créez un template d'email
+4. Récupérez vos 3 clés (Service ID, Template ID, Public Key)
 
 ### 4. Configuration des variables d'environnement
-
-#### Frontend (`.env`)
 
 ```bash
 cd frontend
 cp .env.example .env
 ```
 
-Contenu de `frontend/.env` :
+Éditez `.env` et renseignez vos clés EmailJS :
+
 ```env
-REACT_APP_BACKEND_URL=http://localhost:8001
-```
-
-#### Backend (`.env`)
-
-```bash
-cd backend
-cp .env.example .env
-```
-
-Contenu de `backend/.env` :
-```env
-MONGO_URL=mongodb://localhost:27017
-DB_NAME=audrey_lavergne
-SECRET_KEY=votre_secret_key_ici
-ENVIRONMENT=development
-```
-
-### 5. Initialiser la base de données
-
-```bash
-# Démarrer MongoDB
-mongod
-
-# Dans un autre terminal
-mongo
-> use audrey_lavergne
-> db.createCollection("appointments")
-> db.createCollection("users")
-> exit
+REACT_APP_EMAILJS_SERVICE_ID=votre_service_id
+REACT_APP_EMAILJS_TEMPLATE_ID=votre_template_id
+REACT_APP_EMAILJS_PUBLIC_KEY=votre_public_key
 ```
 
 ---
